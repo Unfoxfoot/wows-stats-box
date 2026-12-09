@@ -172,4 +172,3 @@ The three capture regions must point at the right places; the app validates thei
 | --- | --- |
 | `ui\README.md` | 浮窗与主板操作细节 / Overlay and mainboard details |
 | `out\shots.jsonl` | 逐发命中样例 / Sample per-hit data |
-| `D:\ai-work-dve\wows-train\` | 与本项目无关的 LoRA 微调环境（已分离）<br>Unrelated LoRA fine-tune environment, kept separate |
